@@ -1,0 +1,32 @@
+[gd_scene load_steps=4 format=3 uid="uid://diyksciouj2f3"]
+
+[ext_resource type="PackedScene" uid="uid://dhnaj86xyhmkm" path="res://enemies/enemy_basic.tscn" id="1_h8uyu"]
+[ext_resource type="PackedScene" uid="uid://c8m2akyxkajgl" path="res://base_bullet/enemy_bullet/enemy_bullet.tscn" id="2_vdo8t"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_o48tj"]
+radius = 14.0
+height = 42.0
+
+[node name="EnemyBio" instance=ExtResource("1_h8uyu")]
+shoots = true
+bullet_scene = ExtResource("2_vdo8t")
+bullet_wait_time_var = 0.1
+kill_me_score = 20
+
+[node name="AnimatedSprite2D" parent="." index="0"]
+animation = &"biomech_1"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" index="0"]
+shape = SubResource("CapsuleShape2D_o48tj")
+
+[node name="Marker2D" type="Marker2D" parent="Booms" index="0"]
+position = Vector2(0, 10)
+
+[node name="Marker2D2" type="Marker2D" parent="Booms" index="1"]
+position = Vector2(0, -8)
+
+[node name="HealthBar" parent="." index="5"]
+offset_left = -16.0
+offset_top = -26.0
+offset_right = 16.0
+offset_bottom = -24.0

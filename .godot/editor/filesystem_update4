@@ -1,0 +1,11 @@
+res://main/main.tscn
+res://health_bar/health_bar.tscn
+res://homing_missile/homing_missile.tscn
+res://sun/sun.tscn
+res://shield/shield.tscn
+res://saucer_manager/saucer_manager.tscn
+res://power_up/power_up.tscn
+res://player/player.tscn
+res://enemies/saucer.tscn
+res://enemies/enemy_bomber.tscn
+res://enemies/enemy_bio.tscn
